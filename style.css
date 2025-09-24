@@ -73,7 +73,7 @@
       text-align: center;
 
       /* Replace URL below with your image */
-      background: url('/assert/images/hero-video-production.jpg') center center/cover no-repeat;
+      background: url('assert/images/hero-video-production.jpg') center center/cover no-repeat;
     }
 
     .hero .span-main {
@@ -499,4 +499,5 @@
     .list-unstyled li a{
       margin-bottom: 10px;
       color: #ccc !important;
+
     }
